@@ -1,0 +1,93 @@
+.container {
+  max-width: 1000px;
+  margin: 20px auto;
+  padding: 0 20px;
+  font-family: Arial, sans-serif;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.header h1 {
+  margin: 0;
+}
+
+.header button {
+  padding: 6px 12px;
+  cursor: pointer;
+  background-color: #f05454;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  transition: 0.2s;
+}
+
+.header button:hover {
+  background-color: #d94343;
+}
+
+.add-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.add-form input {
+  padding: 6px 10px;
+  flex: 1;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.add-form button {
+  padding: 6px 12px;
+  cursor: pointer;
+  background-color: #30475e;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  transition: 0.2s;
+}
+
+.add-form button:hover {
+  background-color: #222f3e;
+}
+
+.lists {
+  display: flex;
+  gap: 50px;
+}
+
+.list, .chart {
+  flex: 1;
+}
+
+.list ul {
+  list-style: none;
+  padding: 0;
+}
+
+.list li {
+  padding: 6px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #eee;
+}
+
+.list li button {
+  background-color: #f05454;
+  border: none;
+  color: #fff;
+  padding: 2px 6px;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.list li button:hover {
+  background-color: #d94343;
+}
